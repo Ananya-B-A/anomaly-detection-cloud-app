@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Anomaly Detection Dashboard</title>
+    <script src="/static/script.js" defer></script>
+    <link rel="stylesheet" href="/static/style.css">
+
+</head>
+<body>
+    <h1>Anomaly Detection Dashboard</h1>
+
+    <div class="input-box">
+        <label>Temperature:</label>
+        <input id="temp" type="number" step="0.01">
+    </div>
+
+    <div class="input-box">
+        <label>Vibration:</label>
+        <input id="vib" type="number" step="0.001">
+    </div>
+
+    <div class="input-box">
+        <label>Load:</label>
+        <input id="load" type="number" step="0.01">
+    </div>
+
+    <button onclick="predict()">Predict Anomaly</button>
+
+    <h2 id="result">Result will appear here</h2>
+</body>
+</html>

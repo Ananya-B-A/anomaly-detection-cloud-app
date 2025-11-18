@@ -1,0 +1,63 @@
+instance=[25.0, 0.02, 0.34] score=0.1370 anomaly=False
+instance=[90, 0.5, 0.99] score=0.0034 anomaly=False
+instance=[90, 0.5, 0.99] score=-0.0504 anomaly=True
+SMTP not configured; skipping email alert.
+instance=[24.66, 0.025, 0.33] score=0.0277 anomaly=False
+instance=[24.83, 0.026, 0.33] score=0.0490 anomaly=False
+instance=[24.5, 0.025, 0.34] score=-0.0004 anomaly=True
+SMTP not configured; skipping email alert.
+instance=[25.01, 0.025, 0.32] score=0.0112 anomaly=False
+instance=[25.17, 0.018, 0.33] score=0.0873 anomaly=False
+instance=[90.0, 0.5, 0.99] score=-0.0504 anomaly=True
+SMTP not configured; skipping email alert.
+instance=[10.0, 0.8, 0.05] score=-0.0533 anomaly=True
+SMTP not configured; skipping email alert.
+instance=[25.0, 5.0, 0.34] score=0.0831 anomaly=False
+instance=[25.31, 0.024, 0.35] score=-0.0196 anomaly=True
+instance=[25.28, 0.014, 0.34] score=0.0065 anomaly=False
+Email alert sent.
+instance=[25.27, 0.016, 0.35] score=0.0116 anomaly=False
+instance=[24.87, 0.025, 0.35] score=0.0238 anomaly=False
+instance=[24.97, 0.02, 0.34] score=0.0799 anomaly=False
+instance=[90.0, 0.5, 0.99] score=-0.0504 anomaly=True
+instance=[10.0, 0.8, 0.05] score=-0.0533 anomaly=True
+Email alert sent.
+instance=[25.0, 5.0, 0.34] score=0.0831 anomaly=False
+Email alert sent.
+instance=[25.0, 0.02, 0.34] score=0.0831 anomaly=False
+instance=[90, 0.5, 0.99] score=-0.0504 anomaly=True
+Email alert sent.
+instance=[24.73, 0.015, 0.35] score=-0.0173 anomaly=True
+instance=[25.09, 0.013, 0.32] score=-0.0063 anomaly=True
+Email alert sent.
+instance=[25.32, 0.018, 0.34] score=-0.0068 anomaly=True
+Email alert sent.
+instance=[25.43, 0.024, 0.33] score=0.0068 anomaly=False
+Email alert sent.
+instance=[24.81, 0.019, 0.36] score=-0.0629 anomaly=True
+instance=[90.0, 0.5, 0.99] score=-0.0504 anomaly=True
+Email alert sent.
+instance=[10.0, 0.8, 0.05] score=-0.0533 anomaly=True
+Email alert sent.
+instance=[25.0, 5.0, 0.34] score=0.0831 anomaly=False
+Email alert sent.
+instance=[25.0, 0.02, 0.34] score=0.0831 anomaly=False
+instance=[90, 0.5, 0.99] score=-0.0504 anomaly=True
+Email alert sent.
+instance=[24.71, 0.013, 0.33] score=0.0108 anomaly=False
+instance=[24.67, 0.011, 0.32] score=-0.0428 anomaly=True
+instance=[25.19, 0.013, 0.33] score=0.0455 anomaly=False
+Email alert sent.
+instance=[25.0, 0.025, 0.34] score=0.0831 anomaly=False
+instance=[24.5, 0.016, 0.33] score=0.0126 anomaly=False
+instance=[90.0, 0.5, 0.99] score=-0.0504 anomaly=True
+instance=[10.0, 0.8, 0.05] score=-0.0533 anomaly=True
+Email alert sent.
+instance=[25.0, 5.0, 0.34] score=0.0831 anomaly=False
+Email alert sent.
+instance=[25, 0.02, 0.33] score=0.1182 anomaly=False
+instance=[25, 0.02, 0.33] score=0.1182 anomaly=False
+instance=[125, 0.02, 0.33] score=0.0068 anomaly=False
+instance=[125, 0.02, 0.33] score=0.0068 anomaly=False
+instance=[125, 4, 5] score=-0.0504 anomaly=True
+Email alert sent.

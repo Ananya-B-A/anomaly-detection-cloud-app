@@ -1,0 +1,15 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 30px;
+}
+
+.input-box {
+    margin: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 18px;
+    cursor: pointer;
+}
